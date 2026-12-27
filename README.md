@@ -1,11 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Rizwan%20Ahmed&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Security%20Engineer%20%E2%80%A2%20Blue%20Team%20%E2%80%A2%20Detection%20Engineering&descAlignY=58&descSize=18" alt="Rizwan Ahmed - Security Engineer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Rizwan%20Ahmed&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Security%20Engineer%20%E2%80%A2%20Security%20Researcher%20%E2%80%A2%20Detection%20Engineering&descAlignY=58&descSize=18" alt="Rizwan Ahmed - Security Engineer and Security Researcher" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=Building+open-source+tools+for+defenders+%F0%9F%9B%A1%EF%B8%8F;SIEM+%2F+SOAR+%E2%80%A2+Google+SecOps+%E2%80%A2+YARA-L;Database+Activity+Monitoring+%E2%80%A2+IBM+Guardium;HSM+%26+Key+Management+%E2%80%A2+Thales+Luna;Detect+%E2%86%92+Triage+%E2%86%92+Respond" alt="Typing intro"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=Building+open-source+tools+for+defenders+%F0%9F%9B%A1%EF%B8%8F;Penetration+Testing+Guides+%E2%80%A2+Attack+to+Detection;SIEM+%2F+SOAR+%E2%80%A2+Google+SecOps+%E2%80%A2+YARA-L;Database+Activity+Monitoring+%E2%80%A2+IBM+Guardium;HSM+%26+Key+Management+%E2%80%A2+Thales+Luna;Detect+%E2%86%92+Triage+%E2%86%92+Respond" alt="Typing intro"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rizwan-ahmed-cdc/)
 [![Detection Gallery](https://img.shields.io/badge/Detection%20Gallery-Browse%20312%20rules-1a5fd0?style=for-the-badge&logo=googlecloud&logoColor=white)](https://rizwancyberlock-svg.github.io/open-yaral-detections/)
+[![Pen Testing](https://img.shields.io/badge/Pen%20Testing-8%20areas-C8102E?style=for-the-badge&logo=owasp&logoColor=white)](penetration-testing/README.md)
 
 </div>
 
@@ -13,14 +14,24 @@
 
 ## 👋 About me
 
-I'm a **Security Engineer on the defender side**. I build detections, design SOC workflows and harden the systems that hold an organization's most sensitive data and keys.
+I'm a **Security Engineer and security researcher on the defender side**. I build detections, design SOC workflows and harden the systems that hold an organization's most sensitive data and keys. I also write penetration testing guides that pair each area's tests with the fix and the signal a SOC should see.
 
 - 🛡️ **SIEM / SOAR:** Google Security Operations (Chronicle), YARA-L 2.0, UDM, detection-as-code
 - 🗄️ **Database Activity Monitoring:** IBM Guardium policies, SQL threat detection, data-access governance
 - 🔐 **Cryptography & HSMs:** Thales Luna HSM, CipherTrust Manager, PKI and key custody
+- 🎯 **Security testing research:** web, API, mobile, network, Active Directory, cloud, AI and data platform checklists
 - 📚 **Learning in public:** I explain security concepts clearly and turn them into tools other defenders can use
 
-## 🚀 Featured projects
+## 📑 Index
+
+| Section | What you will find |
+|---|---|
+| 🔎 [Detection and response](#-detection-and-response) | Detection rules, playbooks, SIEM onboarding and query translation |
+| 🎯 [Penetration testing](#-penetration-testing) | Testing guides and checklists in 8 areas, starting with web applications |
+| 🧰 [Tech I work with](#-tech-i-work-with) | Platforms, languages and frameworks |
+| 🌱 [Currently](#-currently) | What I am working on now |
+
+## 🔎 Detection and response
 
 <table>
 <tr>
@@ -67,7 +78,68 @@ flowchart LR
   K["🔷 sentinel-kql-detections<br/>Detect in Microsoft Sentinel"] --> T
   D --> R["🪨 rosetta-siem<br/>Run it on any SIEM"]
   R --> T
+  P["🎯 penetration-testing<br/>Test the controls"] --> D
+  P --> K
 ```
+
+## 🎯 Penetration testing
+
+Checklists for authorised testing, written so that every finding can become a detection. **[Open the penetration testing index](penetration-testing/README.md)**
+
+<table>
+<tr>
+<td width="25%" valign="top">
+
+### 🕸️ [Web application](penetration-testing/web-application.md)
+**396 tests in 36 chapters.** Full guide, also in Word
+
+</td>
+<td width="25%" valign="top">
+
+### 🔌 [API](penetration-testing/api.md)
+10 core tests. Starter checklist
+
+</td>
+<td width="25%" valign="top">
+
+### 📱 [Mobile](penetration-testing/mobile.md)
+9 core tests. Starter checklist
+
+</td>
+<td width="25%" valign="top">
+
+### 🌐 [Network and infrastructure](penetration-testing/network.md)
+9 core tests. Starter checklist
+
+</td>
+</tr>
+<tr>
+<td width="25%" valign="top">
+
+### 🏰 [Active Directory and Entra ID](penetration-testing/active-directory.md)
+10 core tests. Starter checklist
+
+</td>
+<td width="25%" valign="top">
+
+### ☁️ [Cloud](penetration-testing/cloud.md)
+9 core tests. Starter checklist
+
+</td>
+<td width="25%" valign="top">
+
+### 🤖 [AI and LLM](penetration-testing/ai-llm.md)
+9 core tests. Starter checklist
+
+</td>
+<td width="25%" valign="top">
+
+### 🗄️ [Database, HSM and key management](penetration-testing/data-platform.md)
+9 core tests. Starter checklist
+
+</td>
+</tr>
+</table>
 
 ## 🧰 Tech I work with
 
@@ -103,11 +175,12 @@ flowchart LR
 ## 🌱 Currently
 
 - 🔭 Expanding detection coverage: Okta, Kubernetes, Palo Alto and Zscaler packs
+- 🎯 Growing the penetration testing starter checklists into full guides
 - 🧪 Building a browser playground for rosetta-siem
 - ✍️ Writing deep-dives on DAM and HSM monitoring, two areas few people publish about
 
 ## 🤝 Let's collaborate
 
-Open to collaborating on **detection engineering, SOC automation and data-security monitoring**. If one of my projects helped your team, a ⭐ helps other defenders find it. PRs with new rules and playbooks are always welcome.
+Open to collaborating on **detection engineering, SOC automation and data-security monitoring**. If one of my projects helped your team, a ⭐ helps other defenders find it. PRs with new rules, playbooks and test cases are always welcome.
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%" alt=""/>
