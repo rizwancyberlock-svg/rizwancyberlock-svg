@@ -2,7 +2,7 @@
 
 Short, practical notes on the security platforms I work with: what each one is, how it works, where it fits and what it does for a defender.
 
-**Jump to:** [Google SecOps](#google-secops) · [Microsoft Sentinel](#microsoft-sentinel) · [IBM QRadar](#ibm-qradar) · [IBM Guardium](#ibm-guardium) · [Thales Luna HSM](#thales-luna-hsm) · [ARCON PAM](#arcon-pam) · [CrowdStrike Falcon](#crowdstrike-falcon)
+**Jump to:** [Google SecOps](#google-secops) · [Microsoft Sentinel](#microsoft-sentinel) · [IBM QRadar](#ibm-qradar) · [IBM Guardium](#ibm-guardium) · [Thales Luna HSM](#thales-luna-hsm) · [ARCON PAM](#arcon-pam) · [CrowdStrike Falcon](#crowdstrike-falcon) · [Illumio](#illumio)
 
 | Platform | Category | The question it answers |
 |---|---|---|
@@ -13,6 +13,7 @@ Short, practical notes on the security platforms I work with: what each one is, 
 | Thales Luna HSM | Hardware security module | Are my most important keys safe, even from administrators? |
 | ARCON PAM | Privileged access management | Who used privileged access, when, and what did they do? |
 | CrowdStrike Falcon | Endpoint, identity and XDR | Is this machine or account compromised, and can I stop it now? |
+| Illumio | Microsegmentation | If one server falls, how far can the attacker go? |
 
 [Back to profile](https://github.com/rizwancyberlock-svg) | [Languages and frameworks](languages-and-frameworks.md)
 
@@ -238,6 +239,37 @@ Short, practical notes on the security platforms I work with: what each one is, 
 
 ---
 
+## Illumio
+
+**What it is.** A microsegmentation platform. It shows how workloads talk to each other and allows only the connections the business needs, so a breach in one place does not spread to the rest.
+
+**Key features**
+- Live map of traffic between applications, servers, cloud workloads and endpoints
+- Policy written with labels such as role, application, environment and location, and not with IP addresses
+- Staged enforcement: idle, visibility only, selective and full
+- Enforcement through the firewall already built into the operating system
+- Fast quarantine and enforcement boundaries for risky ports
+
+**How it works.** A lightweight agent called the VEN reports traffic to the Policy Compute Engine (PCE). The PCE draws the map, turns label-based policy into firewall rules for each workload and sends them back to the VEN. When a workload moves or changes address, its policy moves with the label.
+
+| Main component | Role |
+|---|---|
+| Policy Compute Engine (PCE) | Central brain for map, policy and rule calculation |
+| Virtual Enforcement Node (VEN) | Agent that reports traffic and programs the host firewall |
+| Labels | Describe each workload in business terms |
+| Traffic map | Shows application dependencies and potentially blocked flows |
+| Rulesets and boundaries | Define what is allowed and what is always denied |
+
+**Use cases.** Ransomware containment, ring-fencing critical applications such as SAP, separating production from development, reducing PCI DSS scope, controlling RDP and SMB, and moving to Zero Trust.
+
+**Why customers choose it.** No network redesign or new hardware in the traffic path, one policy across data centre and cloud, and the ability to test a rule against real traffic before enforcing it.
+
+**How it protects.** It *prevents* lateral movement by closing unneeded paths, *limits* the blast radius when something is compromised, *reveals* connections nobody knew about, and helps *contain* an incident by isolating a workload quickly.
+
+**Know before you start.** Labels decide success, so clean up the asset data first. Stay in visibility mode long enough to capture month-end and backup traffic, then enforce one application at a time.
+
+---
+
 ## How they fit together
 
 A typical privileged account attack shows why no single tool is enough.
@@ -245,6 +277,7 @@ A typical privileged account attack shows why no single tool is enough.
 | Stage | What the attacker does | Who sees or stops it |
 |---|---|---|
 | Entry | Runs malware on a laptop | CrowdStrike Falcon |
+| Movement | Scans and connects to other servers | Illumio |
 | Privilege | Tries to use an administrator account | ARCON PAM |
 | Data access | Reads a customer table in bulk | IBM Guardium |
 | Key access | Tries to obtain the encryption key | Thales Luna HSM |
@@ -252,7 +285,7 @@ A typical privileged account attack shows why no single tool is enough.
 
 ---
 
-**References:** [Google SecOps](https://docs.cloud.google.com/chronicle/docs/secops/secops-architecture) · [Microsoft Sentinel](https://learn.microsoft.com/azure/sentinel/sentinel-overview) · [IBM QRadar](https://www.ibm.com/docs/SS42VS_7.4/com.ibm.qradar.doc/c_qradar_deployment_guide_arch.html) · [IBM Guardium](https://www.ibm.com/docs/en/SSMPHH_12.x/com.ibm.guardium.doc.stap/proxy/proxy_overview.html) · [Thales Luna HSM](https://thalesdocs.com/gphsm/luna/7/docs/network/Content/Product_Overview/the_luna_hsm.htm) · [ARCON PAM](https://arconnet.com/products/privileged-access-management) · [CrowdStrike Falcon](https://www.crowdstrike.com/en-us/falcon-platform/)
+**References:** [Google SecOps](https://docs.cloud.google.com/chronicle/docs/secops/secops-architecture) · [Microsoft Sentinel](https://learn.microsoft.com/azure/sentinel/sentinel-overview) · [IBM QRadar](https://www.ibm.com/docs/SS42VS_7.4/com.ibm.qradar.doc/c_qradar_deployment_guide_arch.html) · [IBM Guardium](https://www.ibm.com/docs/en/SSMPHH_12.x/com.ibm.guardium.doc.stap/proxy/proxy_overview.html) · [Thales Luna HSM](https://thalesdocs.com/gphsm/luna/7/docs/network/Content/Product_Overview/the_luna_hsm.htm) · [ARCON PAM](https://arconnet.com/products/privileged-access-management) · [CrowdStrike Falcon](https://www.crowdstrike.com/en-us/falcon-platform/) · [Illumio](https://product-docs-repo.illumio.com/Tech-Docs/Core/24.2/Getting%20Started/out/en/introducing-illumio-core/illumio-core-overview.html)
 
 Product names belong to their owners. These are my own notes, not vendor material. Check the vendor's site for current features and licensing.
 
