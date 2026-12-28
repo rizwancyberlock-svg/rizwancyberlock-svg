@@ -159,23 +159,25 @@ flowchart LR
 
 ## 🧰 Tech I work with
 
-**Security platforms**
-![Google SecOps](https://img.shields.io/badge/Google%20SecOps-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Microsoft Sentinel](https://img.shields.io/badge/Microsoft%20Sentinel-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white)
-![IBM QRadar](https://img.shields.io/badge/IBM%20QRadar-052FAD?style=flat-square&logo=ibm&logoColor=white)
-![IBM Guardium](https://img.shields.io/badge/IBM%20Guardium-052FAD?style=flat-square&logo=ibm&logoColor=white)
-![Thales Luna HSM](https://img.shields.io/badge/Thales%20Luna%20HSM-242A75?style=flat-square)
-![CyberArk](https://img.shields.io/badge/CyberArk-0066B3?style=flat-square)
-![CrowdStrike](https://img.shields.io/badge/CrowdStrike-FC0000?style=flat-square)
+Click any badge for a short overview: what it is, how it works, main components, use cases and how it protects.
 
-**Languages & frameworks**
-![YARA-L](https://img.shields.io/badge/YARA--L%202.0-34A853?style=flat-square)
-![KQL](https://img.shields.io/badge/KQL-0078D4?style=flat-square)
-![SPL](https://img.shields.io/badge/SPL-65A637?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-C8102E?style=flat-square)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+**[Security platforms](tech/security-platforms.md)**
+[![Google SecOps](https://img.shields.io/badge/Google%20SecOps-4285F4?style=flat-square&logo=googlecloud&logoColor=white)](tech/security-platforms.md#google-secops)
+[![Microsoft Sentinel](https://img.shields.io/badge/Microsoft%20Sentinel-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)](tech/security-platforms.md#microsoft-sentinel)
+[![IBM QRadar](https://img.shields.io/badge/IBM%20QRadar-052FAD?style=flat-square&logo=ibm&logoColor=white)](tech/security-platforms.md#ibm-qradar)
+[![IBM Guardium](https://img.shields.io/badge/IBM%20Guardium-052FAD?style=flat-square&logo=ibm&logoColor=white)](tech/security-platforms.md#ibm-guardium)
+[![Thales Luna HSM](https://img.shields.io/badge/Thales%20Luna%20HSM-242A75?style=flat-square)](tech/security-platforms.md#thales-luna-hsm)
+[![ARCON PAM](https://img.shields.io/badge/ARCON%20PAM-0066B3?style=flat-square)](tech/security-platforms.md#arcon-pam)
+[![CrowdStrike](https://img.shields.io/badge/CrowdStrike-FC0000?style=flat-square)](tech/security-platforms.md#crowdstrike-falcon)
+[![Illumio](https://img.shields.io/badge/Illumio-F97316?style=flat-square)](tech/security-platforms.md#illumio)
+
+**[Languages & frameworks](tech/languages-and-frameworks.md)**
+[![YARA-L](https://img.shields.io/badge/YARA--L%202.0-34A853?style=flat-square)](tech/languages-and-frameworks.md#yara-l-20)
+[![KQL](https://img.shields.io/badge/KQL-0078D4?style=flat-square)](tech/languages-and-frameworks.md#kql)
+[![SPL](https://img.shields.io/badge/SPL-65A637?style=flat-square)](tech/languages-and-frameworks.md#spl)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](tech/languages-and-frameworks.md#python)
+[![MITRE ATT&CK](https://img.shields.io/badge/MITRE%20ATT%26CK-C8102E?style=flat-square)](tech/languages-and-frameworks.md#mitre-attck)
+[![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)](tech/languages-and-frameworks.md#github-actions)
 
 **Compliance context:** PCI DSS · SOC 2 · HIPAA · GDPR
 
