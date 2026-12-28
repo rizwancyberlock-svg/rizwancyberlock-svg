@@ -2,7 +2,7 @@
 
 What I use to write detections, automate work and describe attacker behaviour, with a small example of each.
 
-**Jump to:** [YARA-L 2.0](#yara-l-20) · [KQL](#kql) · [SPL](#spl) · [Python](#python) · [MITRE ATT&CK](#mitre-attck) · [GitHub Actions](#github-actions)
+**Jump to:** [YARA-L 2.0](#yara-l-20) · [KQL](#kql) · [Python](#python) · [MITRE ATT&CK](#mitre-attck) · [GitHub Actions](#github-actions)
 
 [Back to profile](https://github.com/rizwancyberlock-svg) | [Security platforms](security-platforms.md)
 
@@ -66,31 +66,6 @@ SigninLogs
 **Why teams choose it.** Quick to learn, fast on large data, and used across the Microsoft security stack.
 
 **How it helps defend.** One query can be a hunt today and a scheduled alert tomorrow. See my [Sentinel detections](https://github.com/rizwancyberlock-svg/sentinel-kql-detections).
-
----
-
-## SPL
-
-**What it is.** Search Processing Language, used to search and analyse machine data in Splunk. I use it mainly when translating detections between SIEMs.
-
-**Key features**
-- Pipe-based commands for filtering, statistics and correlation
-- Works on raw text as well as parsed fields
-- Accelerated searches through data models
-
-**How it works.** A base search selects events, and each command after a pipe changes the result.
-
-```text
-index=auth action=failure
-| stats count dc(user) AS users BY src_ip
-| where users > 10
-```
-
-**Use cases.** Correlation searches, reports, investigation, and migration of rules to another SIEM.
-
-**Why teams choose it.** It is flexible with untidy data and has years of public examples.
-
-**How it helps defend.** Knowing it lets a team carry proven detections across a migration. See [rosetta-siem](https://github.com/rizwancyberlock-svg/rosetta-siem).
 
 ---
 
