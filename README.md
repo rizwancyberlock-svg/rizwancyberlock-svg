@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rizwan-ahmed-cdc/)
 [![Detection Gallery](https://img.shields.io/badge/Detection%20Gallery-Browse%20312%20rules-1a5fd0?style=for-the-badge&logo=googlecloud&logoColor=white)](https://rizwancyberlock-svg.github.io/open-yaral-detections/)
-[![Pen Testing](https://img.shields.io/badge/Pen%20Testing-8%20areas-C8102E?style=for-the-badge&logo=owasp&logoColor=white)](penetration-testing/README.md)
+[![Pen Testing](https://img.shields.io/badge/Pen%20Testing-1%2C142%20tests-C8102E?style=for-the-badge&logo=owasp&logoColor=white)](penetration-testing/README.md)
 
 </div>
 
@@ -19,7 +19,7 @@ I'm a **Security Engineer and security researcher on the defender side**. I buil
 - 🛡️ **SIEM / SOAR:** Google Security Operations (Chronicle), YARA-L 2.0, UDM, detection-as-code
 - 🗄️ **Database Activity Monitoring:** IBM Guardium policies, SQL threat detection, data-access governance
 - 🔐 **Cryptography & HSMs:** Thales Luna HSM, CipherTrust Manager, PKI and key custody
-- 🎯 **Security testing research:** web, API, mobile, network, Active Directory, cloud, AI and data platform checklists
+- 🎯 **Security testing research:** web, API, mobile, network, Active Directory, cloud, AI and data platform guides
 - 📚 **Learning in public:** I explain security concepts clearly and turn them into tools other defenders can use
 
 ## 📑 Index
@@ -27,7 +27,7 @@ I'm a **Security Engineer and security researcher on the defender side**. I buil
 | Section | What you will find |
 |---|---|
 | 🔎 [Detection and response](#-detection-and-response) | Detection rules, playbooks, SIEM onboarding and query translation |
-| 🎯 [Penetration testing](#-penetration-testing) | Testing guides and checklists in 8 areas, starting with web applications |
+| 🎯 [Penetration testing](#-penetration-testing) | 8 full guides with 1,142 test cases |
 | 🧰 [Tech I work with](#-tech-i-work-with) | Platforms, languages and frameworks |
 | 🌱 [Currently](#-currently) | What I am working on now |
 
@@ -84,32 +84,40 @@ flowchart LR
 
 ## 🎯 Penetration testing
 
-Checklists for authorised testing, written so that every finding can become a detection. **[Open the penetration testing index](penetration-testing/README.md)**
+**1,142 test cases in 8 full guides** for authorised testing, written so that every finding can become a detection. Read them here on GitHub or take a PDF. **[Open the penetration testing index](penetration-testing/README.md)**
 
 <table>
 <tr>
 <td width="25%" valign="top">
 
 ### 🕸️ [Web application](penetration-testing/web-application.md)
-**396 tests in 36 chapters.** Full guide, also in Word
+**396 tests in 36 chapters**
+
+[Read](penetration-testing/web-application.md) · [PDF](penetration-testing/downloads/Web-Application-Penetration-Testing-Guide.pdf)
 
 </td>
 <td width="25%" valign="top">
 
 ### 🔌 [API](penetration-testing/api.md)
-10 core tests. Starter checklist
+**116 tests in 14 chapters**
+
+[Read](penetration-testing/api.md) · [PDF](penetration-testing/downloads/API-Penetration-Testing-Guide.pdf)
 
 </td>
 <td width="25%" valign="top">
 
 ### 📱 [Mobile](penetration-testing/mobile.md)
-9 core tests. Starter checklist
+**86 tests in 10 chapters**
+
+[Read](penetration-testing/mobile.md) · [PDF](penetration-testing/downloads/Mobile-Application-Penetration-Testing-Guide.pdf)
 
 </td>
 <td width="25%" valign="top">
 
 ### 🌐 [Network and infrastructure](penetration-testing/network.md)
-9 core tests. Starter checklist
+**91 tests in 11 chapters**
+
+[Read](penetration-testing/network.md) · [PDF](penetration-testing/downloads/Network-Infrastructure-Penetration-Testing-Guide.pdf)
 
 </td>
 </tr>
@@ -117,25 +125,33 @@ Checklists for authorised testing, written so that every finding can become a de
 <td width="25%" valign="top">
 
 ### 🏰 [Active Directory and Entra ID](penetration-testing/active-directory.md)
-10 core tests. Starter checklist
+**114 tests in 13 chapters**
+
+[Read](penetration-testing/active-directory.md) · [PDF](penetration-testing/downloads/Active-Directory-Entra-ID-Penetration-Testing-Guide.pdf)
 
 </td>
 <td width="25%" valign="top">
 
 ### ☁️ [Cloud](penetration-testing/cloud.md)
-9 core tests. Starter checklist
+**112 tests in 12 chapters**
+
+[Read](penetration-testing/cloud.md) · [PDF](penetration-testing/downloads/Cloud-Penetration-Testing-Guide.pdf)
 
 </td>
 <td width="25%" valign="top">
 
 ### 🤖 [AI and LLM](penetration-testing/ai-llm.md)
-9 core tests. Starter checklist
+**110 tests in 13 chapters**
+
+[Read](penetration-testing/ai-llm.md) · [PDF](penetration-testing/downloads/AI-LLM-Penetration-Testing-Guide.pdf)
 
 </td>
 <td width="25%" valign="top">
 
 ### 🗄️ [Database, HSM and key management](penetration-testing/data-platform.md)
-9 core tests. Starter checklist
+**117 tests in 12 chapters**
+
+[Read](penetration-testing/data-platform.md) · [PDF](penetration-testing/downloads/Database-HSM-Key-Management-Testing-Guide.pdf)
 
 </td>
 </tr>
@@ -175,7 +191,7 @@ Checklists for authorised testing, written so that every finding can become a de
 ## 🌱 Currently
 
 - 🔭 Expanding detection coverage: Okta, Kubernetes, Palo Alto and Zscaler packs
-- 🎯 Growing the penetration testing starter checklists into full guides
+- 🎯 Turning the penetration testing guides into matching detections
 - 🧪 Building a browser playground for rosetta-siem
 - ✍️ Writing deep-dives on DAM and HSM monitoring, two areas few people publish about
 
