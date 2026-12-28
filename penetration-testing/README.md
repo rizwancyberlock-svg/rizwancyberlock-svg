@@ -1,23 +1,23 @@
 # 🎯 Penetration Testing
 
-**Security testing checklists written from the defender's side.** Every area covers what to test, what counts as a failure, how to fix it and what the SOC should see when it happens.
+**1,142 test cases in 8 guides, written from the defender's side.** Every test has a procedure and a clear failure condition. Every chapter ends with the fix and with what the SOC should see.
 
 > For authorised testing only. Get written permission before you test anything you do not own.
 
 ## Index
 
-| Area | Scope | Tests | Status |
-|---|---|---|---|
-| 🕸️ **[Web application](web-application.md)** | Websites, web APIs, identity, e-commerce and banking logic | 396 | Full guide ([Word](Web-Application-Penetration-Testing-Guide.docx)) |
-| 🔌 **[API](api.md)** | REST, GraphQL, SOAP and gRPC services, with or without a user interface | 10 | Starter checklist |
-| 📱 **[Mobile](mobile.md)** | Android and iOS applications and the APIs behind them | 9 | Starter checklist |
-| 🌐 **[Network and infrastructure](network.md)** | External perimeter, internal network, remote access and segmentation | 9 | Starter checklist |
-| 🏰 **[Active Directory and Entra ID](active-directory.md)** | On-premises domains, hybrid identity and cloud directories | 10 | Starter checklist |
-| ☁️ **[Cloud](cloud.md)** | AWS, Azure and Google Cloud accounts, identities, storage, workloads and pipelines | 9 | Starter checklist |
-| 🤖 **[AI and LLM](ai-llm.md)** | Chatbots, copilots, retrieval systems and agents that call tools | 9 | Starter checklist |
-| 🗄️ **[Database, HSM and key management](data-platform.md)** | Databases, activity monitoring, encryption and key custody | 9 | Starter checklist |
+Each guide can be read in full here on GitHub. PDF and Word copies are there if you want to print or edit.
 
-**461 tests in 8 areas.** Starter checklists hold the core tests for an area and will grow into full guides.
+| Guide | Scope | Chapters | Tests | On GitHub | PDF | Word |
+|---|---|---|---|---|---|---|
+| 🕸️ **[Web application](web-application.md)** | Websites, web APIs, identity, e-commerce and banking logic | 36 | 396 | [Read](web-application.md) | [PDF](downloads/Web-Application-Penetration-Testing-Guide.pdf) | [Word](downloads/Web-Application-Penetration-Testing-Guide.docx?raw=true) |
+| 🔌 **[API](api.md)** | REST, GraphQL, SOAP, gRPC and event-driven APIs, with or without a user interface | 14 | 116 | [Read](api.md) | [PDF](downloads/API-Penetration-Testing-Guide.pdf) | [Word](downloads/API-Penetration-Testing-Guide.docx?raw=true) |
+| 📱 **[Mobile](mobile.md)** | Android and iOS applications, their device storage and the services behind them | 10 | 86 | [Read](mobile.md) | [PDF](downloads/Mobile-Application-Penetration-Testing-Guide.pdf) | [Word](downloads/Mobile-Application-Penetration-Testing-Guide.docx?raw=true) |
+| 🌐 **[Network and infrastructure](network.md)** | External perimeter, internal network, segmentation, wireless, network devices, virtualisation and backup | 11 | 91 | [Read](network.md) | [PDF](downloads/Network-Infrastructure-Penetration-Testing-Guide.pdf) | [Word](downloads/Network-Infrastructure-Penetration-Testing-Guide.docx?raw=true) |
+| 🏰 **[Active Directory and Entra ID](active-directory.md)** | On-premises domains, certificate services, hybrid identity and the Entra ID tenant | 13 | 114 | [Read](active-directory.md) | [PDF](downloads/Active-Directory-Entra-ID-Penetration-Testing-Guide.pdf) | [Word](downloads/Active-Directory-Entra-ID-Penetration-Testing-Guide.docx?raw=true) |
+| ☁️ **[Cloud](cloud.md)** | AWS, Azure and Google Cloud accounts, identities, data, networks, containers, serverless and pipelines | 12 | 112 | [Read](cloud.md) | [PDF](downloads/Cloud-Penetration-Testing-Guide.pdf) | [Word](downloads/Cloud-Penetration-Testing-Guide.docx?raw=true) |
+| 🤖 **[AI and LLM](ai-llm.md)** | Chatbots, copilots, retrieval systems, agents, tool servers and the platforms that run them | 13 | 110 | [Read](ai-llm.md) | [PDF](downloads/AI-LLM-Penetration-Testing-Guide.pdf) | [Word](downloads/AI-LLM-Penetration-Testing-Guide.docx?raw=true) |
+| 🗄️ **[Database, HSM and key management](data-platform.md)** | Databases, database activity monitoring, encryption, HSMs and key management platforms | 12 | 117 | [Read](data-platform.md) | [PDF](downloads/Database-HSM-Key-Management-Testing-Guide.pdf) | [Word](downloads/Database-HSM-Key-Management-Testing-Guide.docx?raw=true) |
 
 ## Which one do I need?
 
@@ -34,9 +34,9 @@ flowchart TD
 
 ## How every test runs
 
-1. **Authorise.** Written permission, scope, contacts and a way to stop. See [Before you start](web-application.md#2-before-you-start).
+1. **Authorise.** Written permission, scope, contacts and a way to stop. Each guide opens with this in section 2.
 2. **Map.** Assets, roles and data flows.
-3. **Test.** Work through the checklist with the least impact that proves the point.
+3. **Test.** Work through the cases with the least impact that proves the point.
 4. **Report.** Use the shared [finding template](web-application.md#finding-template).
 5. **Detect.** Compare the test timeline with what the SOC saw.
 6. **Retest.** Confirm the fix and the new detection.

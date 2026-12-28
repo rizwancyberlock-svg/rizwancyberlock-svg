@@ -1,16 +1,15 @@
-# Web Application Penetration Testing Guide
+# 🕸️ Web Application Penetration Testing Guide
 
-**396 test cases across 36 chapters, each with a procedure and a clear failure condition, plus fixes and what the SOC should see**
+**396 test cases in 36 chapters. Read the whole guide on this page, or take a copy.**
+
+[Download PDF](downloads/Web-Application-Penetration-Testing-Guide.pdf) | [Download Word](downloads/Web-Application-Penetration-Testing-Guide.docx?raw=true) | [All guides](README.md) | Next: [API](api.md)
 
 **Author:** Rizwan Ahmed | **Version:** 1.0 | **Date:** 27 December 2026
 
-[Download the Word version](Web-Application-Penetration-Testing-Guide.docx)
-
-[Penetration testing index](README.md)
-
 > For authorised testing only. Get written permission before you test anything you do not own.
 
-## Contents
+<details open>
+<summary><b>Contents</b></summary>
 
 - [1. About this guide](#1-about-this-guide)
 - [2. Before you start](#2-before-you-start)
@@ -63,6 +62,8 @@
 - [6. Closure checklist](#6-closure-checklist)
 - [7. Coverage against the OWASP Top 10:2025](#7-coverage-against-the-owasp-top-102025)
 - [8. References](#8-references)
+
+</details>
 
 ## 1. About this guide
 
@@ -190,7 +191,7 @@ Bursts of 404 responses from one source, sequential path requests, scanner user 
 
 #### CFG. Security headers, TLS and platform configuration
 
-*OWASP Top 10:2025: A02, A04 | WSTG CONF-01 to CONF-07, CLNT-09, CRYP-01 | CWE-16, CWE-319, CWE-1021*
+*OWASP Top 10:2025: A02, A04 | WSTG CONF-01 to CONF-07, CLNT-09, CRYP-01 | CWE-1188, CWE-319, CWE-1021*
 
 Header findings are easy to raise and easy to overrate. Report them in proportion: a missing header matters most when it removes the last defence against a weakness you can actually show.
 
@@ -980,7 +981,7 @@ Log prompts, tool calls and refusals with user identity. Alert on unusual tool s
 
 #### LOG. General business logic and race conditions
 
-*OWASP Top 10:2025: A06 | WSTG BUSL-01 to BUSL-07 | CWE-840, CWE-362, CWE-841*
+*OWASP Top 10:2025: A06 | WSTG BUSL-01 to BUSL-07 | CWE-841, CWE-362*
 
 Business logic flaws use valid requests in ways nobody intended, so tools will not find them. Read the process documents, ask what would cost the business money, and try exactly that.
 
@@ -1004,7 +1005,7 @@ Identical transactions within milliseconds, out-of-sequence events, and values o
 
 #### ECO. E-commerce: purchase, cart, order and wish list
 
-*OWASP Top 10:2025: A01, A06 | WSTG BUSL-01 to BUSL-06, ATHZ-04 | CWE-639, CWE-840, CWE-472*
+*OWASP Top 10:2025: A01, A06 | WSTG BUSL-01 to BUSL-06, ATHZ-04 | CWE-639, CWE-841, CWE-472*
 
 Use test payment cards and arrange with the client how test orders will be cancelled and stock restored.
 
@@ -1075,7 +1076,7 @@ Orders whose paid amount differs from the catalogue price, repeated voucher fail
 
 #### BNK. Banking and financial services
 
-*OWASP Top 10:2025: A01, A06 | WSTG BUSL-01 to BUSL-07, ATHZ-04 | CWE-639, CWE-840, CWE-362*
+*OWASP Top 10:2025: A01, A06 | WSTG BUSL-01 to BUSL-07, ATHZ-04 | CWE-639, CWE-841, CWE-362*
 
 Use dedicated test customers and accounts. Move only test funds, record each transaction reference, and reconcile with the client at the end of every day. In the cases below, user A is the tester and user B is a second test customer.
 
@@ -1348,3 +1349,12 @@ WSTG identifiers in each chapter refer to version 4.2 of the OWASP Web Security 
 - [Azure Instance Metadata Service](https://learn.microsoft.com/azure/virtual-machines/instance-metadata-service)
 
 **Use.** For authorised security testing and education only. The author accepts no liability for misuse or for damage caused by testing without permission.
+
+## Related
+
+- [Google SecOps detections](https://github.com/rizwancyberlock-svg/open-yaral-detections) and [Sentinel detections](https://github.com/rizwancyberlock-svg/sentinel-kql-detections): rules to test against
+- [SOC triage playbooks](https://github.com/rizwancyberlock-svg/soc-triage-playbooks): how to investigate what these tests should raise
+
+---
+
+[All guides](README.md) | Next: [API](api.md)
